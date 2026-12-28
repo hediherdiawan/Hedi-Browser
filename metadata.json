@@ -1,0 +1,6 @@
+{
+  "name": "Hedi Browser",
+  "description": "Fast, private mobile browser with tabs, incognito mode, Brave-style Shields, cloud bookmark sync, smart media detection, and a multi-threaded download accelerator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

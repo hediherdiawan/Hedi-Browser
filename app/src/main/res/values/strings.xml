@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Hedi Browser</string>
+    <string name="cd_hedi_logo">Logo Hedi Browser</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_forward">Maju</string>
+    <string name="cd_reload">Muat ulang</string>
+    <string name="cd_stop">Hentikan</string>
+    <string name="cd_home">Beranda</string>
+    <string name="cd_tabs">Tab</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_shields">Perisai Hedi</string>
+    <string name="cd_bookmark">Simpan bookmark</string>
+    <string name="cd_media_download">Unduh media terdeteksi</string>
+    <string name="cd_close_tab">Tutup tab</string>
+    <string name="cd_new_tab">Tab baru</string>
+    <string name="cd_search">Cari atau masukkan URL</string>
+    <string name="cd_clear">Bersihkan</string>
+    <string name="cd_share">Bagikan</string>
+    <string name="cd_downloads">Pengelola unduhan</string>
+    <string name="cd_incognito">Mode penyamaran</string>
+    <string name="cd_pause">Jeda</string>
+    <string name="cd_resume">Lanjutkan</string>
+    <string name="cd_delete">Hapus</string>
+    <string name="cd_open_file">Buka file</string>
+    <string name="cd_settings">Pengaturan</string>
+    <string name="notification_channel_downloads">Unduhan Hedi Browser</string>
+    <string name="notification_channel_media">Deteksi Media</string>
+</resources>
